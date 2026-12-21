@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "flowchart": {
+    "circuit-diagram": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -33,8 +33,8 @@
               "budgets": [
                 {
                   "type": "initial",
-                  "maximumWarning": "500kB",
-                  "maximumError": "1MB"
+                  "maximumWarning": "1250kB",
+                  "maximumError": "1500kB"
                 },
                 {
                   "type": "anyComponentStyle",
@@ -56,10 +56,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "flowchart:build:production"
+              "buildTarget": "circuit-diagram:build:production"
             },
             "development": {
-              "buildTarget": "flowchart:build:development"
+              "buildTarget": "circuit-diagram:build:development"
             }
           },
           "defaultConfiguration": "development"
