@@ -8,6 +8,8 @@ ready: true
 
 Design electronic circuit diagrams with a drag-and-drop component library, editable component properties, component rotation, automatic terminal connections, orthogonal wire routing, wire crossings and junctions, and SVG/PNG/JPG export.
 
+> **For coding agents.** This guide explains how the starter works and where to make changes. If you already have it running, jump to [Architecture](#architecture).
+
 ## Architecture
 
 `App` binds [diagram options](src/app/diagram-options.ts) and model options to the Angular surface. The shape definitions describe symbols and terminals. The model holds placements, connections and the properties displayed by the inspector.
